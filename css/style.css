@@ -17,7 +17,7 @@ body {
     margin: 0;
     font-family: Arial, Helvetica, sans-serif;
     line-height: 1.6;
-    color: var(--text);
+    color: #222222;
 }
 
 img {
@@ -38,16 +38,16 @@ img {
 
 h1,
 h3 {
-    color: var(--blue);
+    color: #1f4e79;
 }
 
 a {
-    color: var(--blue);
+    color: #1f4e79;
 }
 
 /* Keyboard focus */
 :focus-visible {
-    outline: 3px solid var(--yellow);
+    outline: 3px solid #f4b942;
     outline-offset: 2px;
 }
 
@@ -63,7 +63,7 @@ a {
 /* Header and navigation */
 header,
 footer {
-    background: var(--blue);
+    background: #1f4e79;
     color: #ffffff;
 }
 
@@ -108,7 +108,7 @@ nav a:hover {
 
 nav a[aria-current="page"],
 .nav-cta {
-    background: var(--yellow);
+    background: #f4b942;
     color: #000000;
 }
 
@@ -122,7 +122,7 @@ main {
 .button {
     display: inline-block;
     padding: 1rem 2rem;
-    background: var(--blue);
+    background: #1f4e79;
     color: #ffffff;
     font-size: 1.3rem;
     font-weight: bold;
@@ -225,12 +225,12 @@ td {
 }
 
 thead th {
-    background: var(--blue);
+    background: #1f4e79;
     color: #ffffff;
 }
 
 tbody tr:nth-child(even) {
-    background: var(--light);
+    background: #f3f6f9;
 }
 
 .price {
@@ -241,7 +241,7 @@ tbody tr:nth-child(even) {
 form {
     max-width: 600px;
     padding: 1.5rem;
-    background: var(--light);
+    background: #f3f6f9;
     border-radius: 8px;
 }
 
@@ -270,7 +270,7 @@ button {
     font: inherit;
     font-weight: bold;
     color: #ffffff;
-    background: var(--blue);
+    background: #1f4e79;
     border: none;
     border-radius: 8px;
     cursor: pointer;
@@ -290,7 +290,7 @@ footer {
 }
 
 footer h2 {
-    color: var(--yellow);
+    color: #f4b942;
 }
 
 footer dt {
