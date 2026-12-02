@@ -8,12 +8,15 @@
       content="Book a dog grooming appointment at Snazzy Paws Grooming."
     />
     <title>Booking | Snazzy Paws Grooming</title>
-    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/style.min.css" />
   </head>
   <body>
     <header>
       <nav aria-label="Main navigation">
-        <a class="logo" href="index.html">Snazzy Paws Grooming</a>
+        <a class="logo" href="index.html">
+          <img src="images/logo.svg" alt="" width="48" height="48" />
+          <span>Snazzy Paws Grooming</span>
+        </a>
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="services.html">Services</a></li>
@@ -40,7 +43,6 @@
               name="owner-name"
               autocomplete="name"
               required
-              aria-required="true"
             />
           </div>
           <div class="form-group">
@@ -51,18 +53,11 @@
               name="email"
               autocomplete="email"
               required
-              aria-required="true"
             />
           </div>
           <div class="form-group">
             <label for="dog-name">Dog's name *</label>
-            <input
-              type="text"
-              id="dog-name"
-              name="dog-name"
-              required
-              aria-required="true"
-            />
+            <input type="text" id="dog-name" name="dog-name" required />
           </div>
           <div class="form-group">
             <label for="breed">Breed</label>
@@ -97,6 +92,9 @@
         <dt>Sunday</dt>
         <dd>Closed</dd>
       </dl>
+      <p>
+        <a href="credits.html" class="credits-link">Photo credits</a>
+      </p>
       <p>&copy; 2026 Snazzy Paws Grooming</p>
     </footer>
   </body>
